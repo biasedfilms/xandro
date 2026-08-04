@@ -22,7 +22,7 @@ A minimal personal dashboard built with vanilla HTML, CSS, and JavaScript.
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/xandro.git
+git clone https://github.com/biasedfilms/xandro.git
 ```
 
 Open `index.html` in your browser.
